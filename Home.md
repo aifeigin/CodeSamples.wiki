@@ -82,7 +82,79 @@ Steps:
 Expected result: "Attempted to divide by zero" message is shown.
 
 Testcase #10
-Description: 
+Description: to test addition of positive decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive decimal (1.5) and push "Enter".
+2. Input positive decimal (1.1) and push "Enter".
+3. Push "+" and "Enter"
+Expected result: program makes correct calculation (1.5+1.1=2.6)
+
+Testcase #11
+Description: to test addition of negative decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input negative decimal (-1.5) and push "Enter".
+2. Input negative decimal (-1.1) and push "Enter".
+3. Push "+" and "Enter"
+Expected result: program makes correct calculation (-1.5+-1.1=-2.6)
+
+Testcase #12
+Description: to test subtraction of positive decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive decimal (1.5) and push "Enter".
+2. Input positive decimal (1.1) and push "Enter".
+3. Push "-" and "Enter"
+Expected result: program makes correct calculation (1.5-1.1=0.4)
+
+Testcase #13
+Description: to test subtraction of negative decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input negative decimal (-1.5) and push "Enter".
+2. Input negative decimal (-1.1) and push "Enter".
+3. Push "-" and "Enter"
+Expected result: program makes correct calculation (-1.5--1.1=-0.4)
+
+Testcase #14
+Description: to test multiplication of positive decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive decimal (5) and push "Enter".
+2. Input positive decimal (5) and push "Enter".
+3. Push "*" and "Enter"
+Expected result: program makes correct calculation (1.5*1.1=1.65)
+
+Testcase #15
+Description: to test multiplication of negative decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input negative decimal (-1.5) and push "Enter".
+2. Input negative decimal (-1.1) and push "Enter".
+3. Push "*" and "Enter"
+Expected result: program makes correct calculation (-1.5*-1.1=-2.6)
+
+Testcase #16
+Description: to test division of positive decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive decimal (1.5) and push "Enter".
+2. Input positive decimal (1.1) and push "Enter".
+3. Push "/" or ":" and "Enter"
+Expected result: program makes correct calculation (1.5:1.1=1.36363636)
+
+Testcase #17
+Description: to test division of negative decimals.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input negative decimal (-1.5) and push "Enter".
+2. Input negative decimals (-1.1) and push "Enter".
+3. Push ":" or "/" and "Enter".
+Expected result: program makes correct calculation (-1.5:-1.1=-1.1)
+
+
+
 
 
 
