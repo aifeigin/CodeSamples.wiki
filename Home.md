@@ -185,31 +185,59 @@ Steps:
 Expected result: program makes correct calculation (-5:-5=1)
 
 Testcase #22
-Description: to test operation field validation.
+Description: to test operation field validation (letters).
 Pre-conditions: open TestHost.exe
 Steps:
 1. Input positive number (5) and push "Enter".
 2. Input positive number (5) and push "Enter".
 3. Input letter "j"
-Expected result: message "not appropriate character" appears
+Expected result: message "not appropriate character" appears.
 
 Testcase #23
-Description: to test first number field validation.
+Description: to test first number field validation (letters).
 Pre-conditions: open TestHost.exe
 Steps:
 1. Input letter "j" and push "Enter".
 2. Input positive number (5) and push "Enter".
 3. Push "+" and "Enter"
-Expected result: message "not appropriate character" appears
+Expected result: message "not appropriate character" appears.
 
 Testcase #24
-Description: to test second number field validation.
+Description: to test second number field validation (letters).
 Pre-conditions: open TestHost.exe
 Steps:
 1. Input positive number (5) and push "Enter".
 2. Input letter "j" and push "Enter".
 3. Push "+" and "Enter"
-Expected result: message "not appropriate character" appears
+Expected result: message "not appropriate character" appears.
+
+Testcase #25
+Description: to test operation field validation (special character).
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive number (5) and push "Enter".
+2. Input positive number (5) and push "Enter".
+3. Input special character "}"
+Expected result: message "not appropriate character" appears.
+
+Testcase #26
+Description: to test first number field validation (special character).
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input letter "}" and push "Enter".
+2. Input positive number (5) and push "Enter".
+3. Push "+" and "Enter"
+Expected result: message "not appropriate character" appears.
+
+Testcase #27
+Description: to test second number field validation (special character).
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive number (5) and push "Enter".
+2. Input letter "}" and push "Enter".
+3. Push "+" and "Enter"
+Expected result: message "not appropriate character" appears.
+
 
 
 
