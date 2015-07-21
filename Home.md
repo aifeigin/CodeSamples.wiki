@@ -184,7 +184,32 @@ Steps:
 3. Push "/" and "Enter".
 Expected result: program makes correct calculation (-5:-5=1)
 
+Testcase #22
+Description: to test operation field validation.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive number (5) and push "Enter".
+2. Input positive number (5) and push "Enter".
+3. Input letter "j"
+Expected result: message "not appropriate character" appears
 
+Testcase #23
+Description: to test first number field validation.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input letter "j" and push "Enter".
+2. Input positive number (5) and push "Enter".
+3. Push "+" and "Enter"
+Expected result: message "not appropriate character" appears
+
+Testcase #24
+Description: to test second number field validation.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive number (5) and push "Enter".
+2. Input letter "j" and push "Enter".
+3. Push "+" and "Enter"
+Expected result: message "not appropriate character" appears
 
 
 
