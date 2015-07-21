@@ -1,4 +1,5 @@
 Code Samples is set of simple tests to emulate software development life cycle processes by the samples.
+
 Testcase #1
 Description: to test addition of positive numbers.
 Pre-conditions: open TestHost.exe
@@ -60,7 +61,7 @@ Pre-conditions: open TestHost.exe
 Steps:
 1. Input positive number (5) and push "Enter".
 2. Input positive number (5) and push "Enter".
-3. Push "/" or ":" and "Enter"
+3. Push ":" and "Enter"
 Expected result: program makes correct calculation (5:5=1)
 
 Testcase #8
@@ -69,7 +70,7 @@ Pre-conditions: open TestHost.exe
 Steps:
 1. Input negative number (-5) and push "Enter".
 2. Input negative number (-5) and push "Enter".
-3. Push ":" or "/" and "Enter".
+3. Push ":" and "Enter".
 Expected result: program makes correct calculation (-5:-5=1)
 
 Testcase #9
@@ -153,6 +154,35 @@ Steps:
 3. Push ":" or "/" and "Enter".
 Expected result: program makes correct calculation (-1.5:-1.1=-1.1)
 
+Testcase #18
+Description: to test button "q".
+Pre-conditions: open TestHost.exe
+Steps: push "q" button
+Expected result: program quits
+
+Testcase #19
+Description: to test capital "Q".
+Pre-conditions: open TestHost.exe
+Steps: push capital "Q" button
+Expected result: program quits
+
+Testcase #20
+Description: to test division of positive numbers.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input positive number (5) and push "Enter".
+2. Input positive number (5) and push "Enter".
+3. Push "/" and "Enter"
+Expected result: program makes correct calculation (5:5=1)
+
+Testcase #21
+Description: to test division of negative numbers.
+Pre-conditions: open TestHost.exe
+Steps:
+1. Input negative number (-5) and push "Enter".
+2. Input negative number (-5) and push "Enter".
+3. Push "/" and "Enter".
+Expected result: program makes correct calculation (-5:-5=1)
 
 
 
